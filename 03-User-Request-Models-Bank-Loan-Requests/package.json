@@ -1,0 +1,17 @@
+{
+  "name": "03-user-request-models-bank-loan-requests",
+  "version": "1.0.0",
+  "description": "Bank Loan Requests REST API with Mongoose relationships and RBAC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.13"
+  }
+}
